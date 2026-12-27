@@ -3,7 +3,7 @@
 <img src="icon.png" width="120" alt="Mansanas logo">
 
 [![Download for Apple TV 3](https://img.shields.io/badge/DOWNLOAD-APPLE%20TV%203-00c49a?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
-[![Version 1.3](https://img.shields.io/badge/VERSION-1.3-0a66c2?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
+[![Version 1.3.1](https://img.shields.io/badge/VERSION-1.3.1-0a66c2?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
 [![Price: free](https://img.shields.io/badge/PRICE-FREE-2ea44f?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
 [![Donate with PayPal](https://img.shields.io/badge/DONATE-PAYPAL-e0286a?style=for-the-badge)](https://www.paypal.com/paypalme/jhaycy17)
 
@@ -26,7 +26,7 @@ Unofficial. Not affiliated with Apple, Google or YouTube.
 
 ## New in 1.3: Live TV
 
-- 44 free channels in categories: Philippines, news, movies, kids, fun, sports and more
+- 43 free channels in categories: Philippines, news, movies, kids, fun, sports and more
 - Add your own M3U playlist (type the link or send it from your phone)
 - Left and right change the channel, up and down change the volume
 
