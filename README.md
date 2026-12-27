@@ -3,11 +3,11 @@
 <img src="icon.png" width="120" alt="Mansanas logo">
 
 [![Download for Apple TV 3](https://img.shields.io/badge/DOWNLOAD-APPLE%20TV%203-00c49a?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
-[![Version 1.0](https://img.shields.io/badge/VERSION-1.0-0a66c2?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
+[![Version 1.1](https://img.shields.io/badge/VERSION-1.1-0a66c2?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
 [![Price: free](https://img.shields.io/badge/PRICE-FREE-2ea44f?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
 [![Donate with PayPal](https://img.shields.io/badge/DONATE-PAYPAL-e0286a?style=for-the-badge)](https://www.paypal.com/paypalme/jhaycy17)
 
-A web browser with YouTube, music, Filipino radio, photo search and weather for a **jailbroken Apple TV 3**.
+A web browser with YouTube, music, radio (Filipino stations, or stations from your country), photo search and weather for a **jailbroken Apple TV 3**.
 Unofficial. Not affiliated with Apple, Google or YouTube.
 
 ## Screenshots
