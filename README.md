@@ -40,6 +40,46 @@ Tested on one Apple TV 3 (AppleTV3,2). Use at your own risk.
 
 If your Apple TV still uses the default root password, change it after installing.
 
+## FAQ
+
+**Do I need a jailbreak?**
+Yes. Mansanas installs only on a jailbroken Apple TV with OpenSSH.
+
+**Does it work on other Apple TV models?**
+The installer accepts Apple TV 3 only. It was tested on an AppleTV3,2.
+
+**Is it free?**
+Yes. Donations are optional.
+
+**The installer asks for a password.**
+It tries the default root password first. If you changed it, type your own.
+
+**How do I update?**
+Download the latest installer and run `INSTALL.bat` again.
+
+**How do I change the volume?**
+Press UP or DOWN while music or radio is playing. For YouTube videos, use the Volume item in the extra options menu.
+
+**A radio station or video will not play.**
+Stations are run by other people and can go offline. Try another one. YouTube changes often, so videos may stop working until there is an update.
+
+**How does it know my country for the radio?**
+It asks Cloudflare which country your internet connection is in. You can also pick the country yourself with the Country button on the Radio screen.
+
+**How do I remove it?**
+Delete `/Applications/AppleTV.app/Appliances/Mansanas.frappliance` on the Apple TV, then restart the Apple TV.
+
+## Credits and notices
+
+- Weather data by [Open-Meteo](https://open-meteo.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+- Radio stations outside the Philippines from [Radio Browser](https://www.radio-browser.info/)
+- [meriyah](https://github.com/meriyah/meriyah) (ISC License)
+- [astring](https://github.com/davidbonnet/astring) (MIT License)
+- [yt-dlp/ejs](https://github.com/yt-dlp/ejs) (Unlicense)
+- [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) `plink`, used by the installer (MIT License)
+
+YouTube is a trademark of Google LLC. Apple TV is a trademark of Apple Inc. Radio stations, videos and music belong to their owners.
+
 ## Support
 
 [Donate via PayPal](https://www.paypal.com/paypalme/jhaycy17)
