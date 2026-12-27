@@ -3,7 +3,7 @@
 <img src="icon.png" width="120" alt="Mansanas logo">
 
 [![Download for Apple TV 3](https://img.shields.io/badge/DOWNLOAD-APPLE%20TV%203-00c49a?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
-[![Version 1.1](https://img.shields.io/badge/VERSION-1.1-0a66c2?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
+[![Version 1.2](https://img.shields.io/badge/VERSION-1.2-0a66c2?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
 [![Price: free](https://img.shields.io/badge/PRICE-FREE-2ea44f?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
 [![Donate with PayPal](https://img.shields.io/badge/DONATE-PAYPAL-e0286a?style=for-the-badge)](https://www.paypal.com/paypalme/jhaycy17)
 
@@ -42,6 +42,18 @@ If your Apple TV still uses the default root password, change it after installin
 
 ## FAQ
 
+**Which websites work?**
+Simple sites work best: Wikipedia, news articles and blogs. The Apple TV's browser engine is old, so heavy modern sites may look wrong or stay blank. Netflix and Roblox will not work.
+
+**What is Reader mode?**
+On an article page, press MENU and choose Reader mode to see just the text and pictures in large letters.
+
+**Why does Google open DuckDuckGo?**
+Google search no longer works on this old browser.
+
+**Is it safe to sign in to websites?**
+Mansanas uses its own TLS connection (Mbed TLS) and checks site certificates, but it has not been independently reviewed. Avoid signing in to important accounts.
+
 **Do I need a jailbreak?**
 Yes. Mansanas installs only on a jailbroken Apple TV with OpenSSH.
 
@@ -73,6 +85,8 @@ Delete `/Applications/AppleTV.app/Appliances/Mansanas.frappliance` on the Apple 
 
 - Weather data by [Open-Meteo](https://open-meteo.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 - Radio stations outside the Philippines from [Radio Browser](https://www.radio-browser.info/)
+- [Mbed TLS](https://github.com/Mbed-TLS/mbedtls) (Apache License 2.0)
+- [Mozilla CA certificate list](https://curl.se/docs/caextract.html) (MPL 2.0)
 - [meriyah](https://github.com/meriyah/meriyah) (ISC License)
 - [astring](https://github.com/davidbonnet/astring) (MIT License)
 - [yt-dlp/ejs](https://github.com/yt-dlp/ejs) (Unlicense)
