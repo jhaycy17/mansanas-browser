@@ -3,11 +3,11 @@
 <img src="icon.png" width="120" alt="Mansanas logo">
 
 [![Download for Apple TV 3](https://img.shields.io/badge/DOWNLOAD-APPLE%20TV%203-00c49a?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
-[![Version 1.2](https://img.shields.io/badge/VERSION-1.2-0a66c2?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
+[![Version 1.3](https://img.shields.io/badge/VERSION-1.3-0a66c2?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
 [![Price: free](https://img.shields.io/badge/PRICE-FREE-2ea44f?style=for-the-badge)](https://github.com/jhaycy17/mansanas-browser/releases/latest)
 [![Donate with PayPal](https://img.shields.io/badge/DONATE-PAYPAL-e0286a?style=for-the-badge)](https://www.paypal.com/paypalme/jhaycy17)
 
-A web browser with YouTube, music, radio (Filipino stations, or stations from your country), photo search and weather for a **jailbroken Apple TV 3**.
+A web browser with Live TV, YouTube, music, radio (Filipino stations, or stations from your country), photo search and weather for a **jailbroken Apple TV 3**.
 Unofficial. Not affiliated with Apple, Google or YouTube.
 
 ## Screenshots
@@ -23,6 +23,12 @@ Unofficial. Not affiliated with Apple, Google or YouTube.
 ## Download
 
 **[Mansanas-Installer.zip](https://github.com/jhaycy17/mansanas-browser/raw/main/Mansanas-Installer.zip)** (Windows)
+
+## New in 1.3: Live TV
+
+- 44 free channels in categories: Philippines, news, movies, kids, fun, sports and more
+- Add your own M3U playlist (type the link or send it from your phone)
+- Left and right change the channel, up and down change the volume
 
 ## Requirements
 
@@ -69,8 +75,14 @@ It tries the default root password first. If you changed it, type your own.
 **How do I update?**
 Download the latest installer and run `INSTALL.bat` again.
 
+**Where do the Live TV channels come from?**
+They are free streams run by the broadcasters or their streaming services, picked from the [iptv-org](https://github.com/iptv-org/iptv) list and by testing them on an Apple TV 3. Mansanas does not host or own any of them. A channel can stop working, show ads or be unavailable in your country.
+
+**Can I add my provider's channels?**
+Yes. Open Live TV and add your M3U playlist link. Use only playlists you have the right to watch.
+
 **How do I change the volume?**
-Press UP or DOWN while music or radio is playing. For YouTube videos, use the Volume item in the extra options menu.
+Press UP or DOWN while Live TV, music or radio is playing. For YouTube videos, use the Volume item in the extra options menu.
 
 **A radio station or video will not play.**
 Stations are run by other people and can go offline. Try another one. YouTube changes often, so videos may stop working until there is an update.
@@ -84,6 +96,7 @@ Delete `/Applications/AppleTV.app/Appliances/Mansanas.frappliance` on the Apple 
 ## Credits and notices
 
 - Weather data by [Open-Meteo](https://open-meteo.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+- Live TV channel links found through [iptv-org](https://github.com/iptv-org/iptv); channels belong to their owners
 - Radio stations outside the Philippines from [Radio Browser](https://www.radio-browser.info/)
 - [Mbed TLS](https://github.com/Mbed-TLS/mbedtls) (Apache License 2.0)
 - [Mozilla CA certificate list](https://curl.se/docs/caextract.html) (MPL 2.0)
